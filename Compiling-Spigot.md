@@ -1,6 +1,6 @@
 # Compiling Spigot
 
-     spigoter compile
+    spigoter compile
 
 Configuration (`spigoter.yml`)
 * `build_dir: <somepath>`
